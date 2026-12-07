@@ -18,23 +18,29 @@
 
 ## 🧭 Sobre mí
 
-Ingeniería Civil en Informática (titulación a fines de 2022). Desarrollo software para el sector del agua en **Ainwater**: plataformas de monitoreo de plantas de tratamiento, ingesta de datos de sensores, infraestructura en la nube y capas de Machine Learning sobre datos operacionales. Me gusta enseñar, porque al traspasar el conocimiento se refuerza lo aprendido.
+Ingeniera Civil Informática de Valparaíso con más de 3 años de experiencia en ingeniería de datos, construcción de pipelines y arquitecturas cloud. Me apasiona resolver problemas complejos de procesamiento de datos a escala, con foco en sistemas resilientes, automatizados y de alta disponibilidad. Me gusta enseñar, porque al traspasar el conocimiento se refuerza lo aprendido.
+
+📄 [Descargar CV (PDF)](CV_ebelleng.pdf)
 
 ---
 
 ## 💼 Experiencia
 
-### Ainwater — Desarrollo de software · desde dic. 2024
-*Tecnología para el sector sanitario y del agua*
+### Data Engineer — Ainwater · 2024 – actual
+*Procesamiento y análisis de datos operativos de plantas de tratamiento de agua*
 
-- **Poseidón** — plataforma de monitoreo, análisis y control operacional de plantas de tratamiento de agua para múltiples clientes (Django/DRF + TimescaleDB, con pruebas automatizadas y CI en GitHub Actions).
-- **Calipso** — capa de inteligencia ML sobre Poseidón: pronósticos, soft sensors, reglas de negocio y recomendaciones a operadores, enviadas a Poseidón vía API REST.
-- **Ingesta de datos y soft sensors** — pipelines serverless en AWS Lambda (S3, SQS) con reintentos y manejo de mensajes fallidos; despliegue de modelos de inferencia sobre PostgreSQL/TimescaleDB.
-- **Infraestructura** — entornos de staging y producción de Poseidón en AWS con Terraform Cloud.
-- **EconSSA** — backend en Django 5.2 (Python 3.12, `uv`).
-- **Academia Ainwater** — academia digital B2B para equipos de plantas de tratamiento: generación de cursos, rutas por perfil, evaluación y certificación verificable.
-- **Agente experto** — asistente virtual de ingeniería para Poseidón: detección de anomalías y alertas explicadas en lenguaje natural, en español, inglés y portugués.
-- **Sitio corporativo** — landing de Ainwater (11ty, HTML/CSS) orientada a SEO y conversión.
+- Desarrollé y mantengo microservicios en AWS (S3, Lambda, RDS) para integrar, procesar y disponibilizar datos operativos en tiempo real.
+- Implementé y operé flujos orquestados con Airflow para automatizar procesos ETL complejos y escalar ante altos volúmenes de datos.
+- Diseñé arquitecturas de datos resilientes, con alta disponibilidad y tolerancia a fallas en producción.
+- Desarrollé conexiones vía API en Python con sistemas externos, estandarizando la ingesta de datos.
+- Monitoreo el desempeño de infraestructura y aplicaciones para detectar cuellos de botella de forma proactiva.
+- Documenté infraestructura y estándares técnicos, alineando al equipo con buenas prácticas.
+- Trabajo en **Poseidón** (plataforma de monitoreo y control de plantas), **Calipso** (capa de ML: pronósticos, soft sensors y recomendaciones), **EconSSA**, **Academia Ainwater** y el sitio corporativo.
+
+### Data Scientist & Data Engineer — Brave Up! · 2023 – 2024
+- Construí y mantuve pipelines end-to-end para recopilar, transformar y disponibilizar datos, con integración a AWS.
+- Diseñé modelos predictivos y análisis estadísticos que apoyaron estrategias de intervención en comunidades escolares.
+- Automaticé reportería y dashboards interactivos, reduciendo el tiempo de análisis.
 
 ### Proyectos independientes
 - 🎵 [Guacha Records](https://guacharecords.cl) — sitio web de la productora musical (Django · HTML · CSS · JavaScript).
@@ -44,7 +50,12 @@ Ingeniería Civil en Informática (titulación a fines de 2022). Desarrollo soft
 
 ## 🎓 Formación
 
-**Ingeniería Civil en Informática** — titulada/o a fines de 2022.
+| Año | Título | Institución |
+|---|---|---|
+| 2018 – 2022 | **Ingeniería Civil Informática** — memoria: algoritmo de aprendizaje por refuerzo para problemas de optimización en logística (CPMP) | PUCV |
+| 2025 | Especialidad en Ingeniería de Datos | Talento Digital · SENCE |
+| 2024 | Certificación Profesional de Ciberseguridad | Google |
+| 2023 | Diplomado en Marketing Digital y Gestión Estratégica | SENCE |
 
 ---
 
@@ -53,6 +64,8 @@ Ingeniería Civil en Informática (titulación a fines de 2022). Desarrollo soft
 | Área | Herramientas |
 |---|---|
 | 🐍 **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white) |
+| 🔄 **Orquestación / ETL** | ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![AWS S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white) ![RDS](https://img.shields.io/badge/RDS-527FFF?style=flat-square&logo=amazonrds&logoColor=white) |
+| 📈 **Visualización** | ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
 | 🗄️ **Datos** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![TimescaleDB](https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black) |
 | 🤖 **ML / IA** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=xgboost&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) |
 | ☁️ **Cloud y DevOps** | ![AWS](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
@@ -76,6 +89,7 @@ Ingeniería Civil en Informática (titulación a fines de 2022). Desarrollo soft
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ebelleng-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ebelleng)
 [![GitHub](https://img.shields.io/badge/GitHub-ebelleng-181717?style=for-the-badge&logo=github)](https://github.com/ebelleng)
 
 *Gracias por pasar por aquí* ✨
